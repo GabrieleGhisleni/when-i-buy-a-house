@@ -41,12 +41,21 @@ export default function App() {
     <TooltipProvider>
       <div className="min-h-svh overflow-x-hidden bg-background text-foreground">
         <header className="border-b">
-          <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-4">
-            <div className="min-w-0">
-              <h1 className="text-xl font-bold tracking-tight sm:text-2xl">When I Buy a House</h1>
-              <p className="text-sm text-muted-foreground">
-                Che casa posso comprare, con che mutuo e che rata?
-              </p>
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+            <div className="flex min-w-0 items-center gap-3">
+              <img
+                src={`${import.meta.env.BASE_URL}house-logo.png`}
+                alt=""
+                width={44}
+                height={44}
+                className="size-10 shrink-0 rounded-lg sm:size-11"
+              />
+              <div className="min-w-0">
+                <h1 className="text-xl font-bold tracking-tight sm:text-2xl">When I Buy a House</h1>
+                <p className="text-sm text-muted-foreground">
+                  Che casa posso comprare, con che mutuo e che rata?
+                </p>
+              </div>
             </div>
             <div className="flex items-center gap-2">
               <Button
